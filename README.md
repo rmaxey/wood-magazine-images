@@ -1,0 +1,1 @@
+# wood-magazine-images
